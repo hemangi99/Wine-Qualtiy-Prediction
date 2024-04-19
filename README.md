@@ -1,4 +1,4 @@
-# Prediction-of-Wine-Quality
+# Prediction of Wine Quality
 
 <img src="https://www.eatingwell.com/thmb/zzGBb0QfRQSjGHX6Scvo7VDscu8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/5-most-popular-wines-adf91bc28ae94efa9d8eaa852ea7122f.jpg">
 
